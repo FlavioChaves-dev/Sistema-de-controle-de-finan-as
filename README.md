@@ -451,7 +451,4 @@ classDiagram
 - Isolar falhas de um observador para que um erro não impeça os demais de serem notificados
 - Levar parcelamento, edição e ganhos também para a versão de terminal
 
-## Autores
 
-- Nome do aluno 1
-- Nome do aluno 2
